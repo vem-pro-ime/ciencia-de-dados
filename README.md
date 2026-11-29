@@ -2,7 +2,7 @@
 
 Página de divulgação do **Bacharelado em Ciência de Dados e Estatística** da Universidade Federal de Uberlândia (IME/UFU), feita para estudantes do ensino médio.
 
-🔗 **No ar:** https://matheusguerrero.github.io/ciencia-de-dados-ufu/
+🔗 **No ar:** https://vem-pro-ime.github.io/ciencia-de-dados/
 🎓 **Site oficial do curso:** https://www.ime.ufu.br/graduacao/ciencia-de-dados-e-estatistica
 
 ## O que tem na página
