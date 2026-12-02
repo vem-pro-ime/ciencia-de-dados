@@ -404,7 +404,7 @@
         ctx.setLineDash([]);
       }
       dot(ox, oy, "#ff9f43", 7 + (1 - anim.out) * 6);
-      var oLabel = step >= S_RESOLVE && step < LAST ? "outlier 👀" : "primo influencer";
+      var oLabel = step >= S_RESOLVE && step < LAST ? "fora da curva 👀" : "primo influenciador";
       pill(oLabel, ox + 14, oy - 10, "#ff9f43", "#1f1000", "left");
       ctx.globalAlpha = 1;
     }
